@@ -1,0 +1,53 @@
+/*
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-rgb: 249, 250, 251;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-rgb: 17, 24, 39;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
+*/
+@import "tailwindcss";
+
+:root {
+  --background: 248, 250, 252;
+  --foreground: 15, 23, 42;
+  --primary: 37, 99, 235;
+  --primary-hover: 29, 78, 216;
+  --card: 255, 255, 255;
+  --card-border: 226, 232, 240;
+  --muted: 241, 245, 249;
+  --muted-foreground: 100, 116, 139;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 15, 23, 42;
+    --foreground: 241, 245, 249;
+    --primary: 59, 130, 246;
+    --primary-hover: 37, 99, 235;
+    --card: 30, 41, 59;
+    --card-border: 51, 65, 85;
+    --muted: 30, 41, 59;
+    --muted-foreground: 148, 163, 184;
+  }
+}
+
+body {
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
