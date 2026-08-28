@@ -1,29 +1,25 @@
-import type { Metadata } from 'next'
-import './globals.css'
-import { Navigation } from '@/components/Navigation'
-import { Footer } from '@/components/Footer'
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import { Navigation } from "@/components/Navigation";
+import { ErrorBoundary } from "@/components/ErrorBoundary";
+
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: ' Property Tools',
-  description: 'Property estimation and market analysis platform',
-}
+  title: "PropertyPortal — Housing Intelligence",
+  description: "Property value estimation and market analysis platform",
+};
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>
-        <div className="min-h-screen flex flex-col">
-          <Navigation />
-          <main className="flex-grow container mx-auto px-4 py-8 max-w-7xl">
-            {children}
-          </main>
-          <Footer />
-        </div>
+      <body className={inter.className}>
+        <Navigation />
+        <main className="min-h-screen">
+          <ErrorBoundary>{children}</ErrorBoundary>
+        </main>
       </body>
     </html>
-  )
+  );
 }
