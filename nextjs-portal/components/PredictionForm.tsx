@@ -39,17 +39,10 @@ export function PredictionForm({ onSubmit, loading }: PredictionFormProps) {
     return Object.keys(newErrors).length === 0;
   };
 
-   const features2list= (features) => {
-    l=[[features.square_footage,features.bedrooms, features.bathrooms, features.year_built, features.log_size, features.distance_to_city_center, features.school_rating]];
-	return l;
-  };
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (validate()) {
       onSubmit(features);
-/*     onSubmit(features2list(features));*/
-
     }
   };
 

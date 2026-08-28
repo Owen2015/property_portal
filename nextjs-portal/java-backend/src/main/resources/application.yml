@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=500,expireAfterWrite=5m
+
+ml:
+  api:
+    url: ${ML_API_URL:http://ml-model:8000}

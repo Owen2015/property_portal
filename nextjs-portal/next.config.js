@@ -6,7 +6,7 @@ const nextConfig = {
     return [
       {
         source: '/api/python/:path*',
-        destination: 'http://127.0.0.1:8001/:path*',
+        destination: 'http://python-backend:8001/:path*',
       },
       {
         source: '/api/java/:path*',
